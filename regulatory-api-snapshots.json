@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T00:24:10.890240+00:00",
+  "checked_at": "2026-12-03T05:37:56.227710+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -12,7 +12,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "dd3d4e60e7b09815c9147bfca4987e946a46671cb29698b948114aa993a9bfc8",
-      "changed": true,
+      "changed": false,
       "content_type": "application/atom+xml;charset=utf-8",
       "bytes_sampled": 152214
     },
@@ -26,7 +26,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "ee329d8a46f3e86cfbb0b5b07c5eae8393d9b1d191451da0adfcb738ae5ec615",
-      "changed": true,
+      "changed": false,
       "content_type": "application/json; charset=utf-8",
       "bytes_sampled": 53395
     },
@@ -40,7 +40,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "b493b36a741e89d8290322df57a7f5b1cf8f0670b00b54948cd2a4a002ffbee3",
-      "changed": true,
+      "changed": false,
       "content_type": "application/json; charset=utf-8",
       "bytes_sampled": 1000000
     },
