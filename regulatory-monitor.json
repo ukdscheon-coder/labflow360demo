@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:44:48.672731+00:00",
+  "generated_at": "2026-12-04T05:10:03.221161+00:00",
   "sources": [
     {
       "id": "uk-cqc",
@@ -7,14 +7,14 @@
       "authority": "CQC",
       "kind": "regulator",
       "url": "https://www.cqc.org.uk/guidance-regulation/providers/registration/scope-registration/regulated-activities/diagnostic-and-screening-procedures",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "sha256": "e15ad16a0fb1fbe4b6837b384adabfe194f3f895f99e8a8f6e9b81ede31a02b3",
-      "previous_sha256": "fff64b75e3fdb4f1c1c02d2bf273b8dbf6a967a1a503b5cc879afd21655e5cd1"
+      "sha256": "7be5b080b29d736e2c6b968a845326257791b47df74855360af1518867e5b652",
+      "previous_sha256": "e15ad16a0fb1fbe4b6837b384adabfe194f3f895f99e8a8f6e9b81ede31a02b3"
     },
     {
       "id": "uk-ukas",
@@ -22,14 +22,14 @@
       "authority": "UKAS",
       "kind": "accreditation",
       "url": "https://www.ukas.com/accreditation/standards/medical-laboratory-accreditation/",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "0f0d7e0be8ab8ab57067a002bce9f7f46b6c8152c90b20c02c76cb71609d8bae",
-      "previous_sha256": "6465234c2a5b5837651d1103060058b9caead478f1a2e5ffb9f296fe15e2e12b"
+      "sha256": "dd6f7c6dcba2464aeb1cce51895954e06db5e20134fdab69a92e5c7a75400297",
+      "previous_sha256": "0f0d7e0be8ab8ab57067a002bce9f7f46b6c8152c90b20c02c76cb71609d8bae"
     },
     {
       "id": "us-clia",
@@ -37,13 +37,13 @@
       "authority": "CMS",
       "kind": "regulation",
       "url": "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
-      "changed": false,
+      "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "637f5101d867476fd103bd0566c05273820d871dc4cbfff54174b0a106d9f60f",
+      "sha256": "245134737edc4120453709f7e3661cce43ff1cbd9cf3e80af1165fa3aee58d94",
       "previous_sha256": "637f5101d867476fd103bd0566c05273820d871dc4cbfff54174b0a106d9f60f"
     },
     {
@@ -52,14 +52,14 @@
       "authority": "eCFR",
       "kind": "law",
       "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "dd1fd36ff5c3a9c90fb8198c45af16a65cff483fac65342b5e165464ecd5c6a5",
-      "previous_sha256": "9334837ec5cd5b4fe4c04f79d3567435a102d8d1bf56abde1ae8f802f6d86e4e"
+      "sha256": "2520c0a2c9c67627f7aa0db4099c4959a20f9ccbcddb6a56d19803cb88d5f245",
+      "previous_sha256": "dd1fd36ff5c3a9c90fb8198c45af16a65cff483fac65342b5e165464ecd5c6a5"
     },
     {
       "id": "au-nata",
@@ -67,14 +67,14 @@
       "authority": "NATA",
       "kind": "accreditation",
       "url": "https://nata.com.au/accreditation/medical-laboratory-accreditation-iso-15189/",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "sha256": "33f31acb210e9fc587cdf2ca14ae8998f70fda0ef68a7ff3b80fb247a19838db",
-      "previous_sha256": "7aed340b9016a792ca771a814b690356f12a8d7b2da2dd266de0a15a5b994eaf"
+      "sha256": "c1022fe0f6e1220c9ef338b37da6b5bb776d80ae7a0b559f619f596b465ea8d3",
+      "previous_sha256": "33f31acb210e9fc587cdf2ca14ae8998f70fda0ef68a7ff3b80fb247a19838db"
     },
     {
       "id": "kr-law",
@@ -82,14 +82,14 @@
       "authority": "Korean National Law Information Center",
       "kind": "law",
       "url": "https://www.law.go.kr/",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": false,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
       "sha256": "3faf51167bd3f95d18c86d05b2610159faac03ab5e398502621f1b03a34bfd8b",
-      "previous_sha256": null
+      "previous_sha256": "3faf51167bd3f95d18c86d05b2610159faac03ab5e398502621f1b03a34bfd8b"
     },
     {
       "id": "jp-law",
@@ -97,7 +97,7 @@
       "authority": "e-Gov",
       "kind": "law",
       "url": "https://laws.e-gov.go.jp/",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": false,
       "review_status": "requires_human_review",
@@ -112,14 +112,14 @@
       "authority": "DHA",
       "kind": "regulator",
       "url": "https://www.dha.gov.ae/",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "5ba13efcf9e397bf4160268dc8fc4fb08f2261dc071680980c4af91a7b177edd",
-      "previous_sha256": "1911d9a157bb47805d43e0a3a6a6dca167843a719c3e10edbfab53394e8861aa"
+      "sha256": "a0fe748fea3ef2e70aa718f1a64f306bf1e5feb8cc65dbca002a21477a2ce5dc",
+      "previous_sha256": "5ba13efcf9e397bf4160268dc8fc4fb08f2261dc071680980c4af91a7b177edd"
     },
     {
       "id": "br-anvisa",
@@ -127,14 +127,14 @@
       "authority": "ANVISA",
       "kind": "regulator",
       "url": "https://www.gov.br/anvisa/pt-br",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "1f9bc28b36c6a2816a9d5066923dcd9307ecdd9b7dbdfa129c4c984ad8d473fb",
-      "previous_sha256": "98135a50d6497ea9fa2c37e29c8f1e3d4c81201ecf68cf0c0adb5e4a74c99c44"
+      "sha256": "af79c55d051d9ca3cf235741d1d7b53954210fbba0f413f5fc899561ad4f82b7",
+      "previous_sha256": "1f9bc28b36c6a2816a9d5066923dcd9307ecdd9b7dbdfa129c4c984ad8d473fb"
     },
     {
       "id": "iso-15189",
@@ -142,14 +142,14 @@
       "authority": "ISO",
       "kind": "licensed-standard-metadata",
       "url": "https://committee.iso.org/standard/15189",
-      "checked_at": "2026-12-03T03:44:48.672731+00:00",
+      "checked_at": "2026-12-04T05:10:03.221161+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html;charset=UTF-8",
-      "sha256": "dbd2cd51634f18c336de69d20fce836c83a51cae54e2f559617cf89f8e438193",
-      "previous_sha256": "600d4731197d4cb35c974f5b3f6ca2d09433044c49d8d6febe3d9980fc23fcb7"
+      "sha256": "a542dfed9168094f306b8619e9140e250d45a62375f2a45712e7a4558cc21a14",
+      "previous_sha256": "dbd2cd51634f18c336de69d20fce836c83a51cae54e2f559617cf89f8e438193"
     }
   ]
 }
