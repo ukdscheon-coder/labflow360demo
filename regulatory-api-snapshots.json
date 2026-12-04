@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T05:37:56.227710+00:00",
+  "checked_at": "2026-12-04T06:21:59.503187+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -11,8 +11,8 @@
       "status": "fetched",
       "review_required": true,
       "http_status": 200,
-      "sha256": "dd3d4e60e7b09815c9147bfca4987e946a46671cb29698b948114aa993a9bfc8",
-      "changed": false,
+      "sha256": "6e4bf4d78bb8ceb0b3230694d2e216c85846946d04bde3e664a70d27014a12bb",
+      "changed": true,
       "content_type": "application/atom+xml;charset=utf-8",
       "bytes_sampled": 152214
     },
