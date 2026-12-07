@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T14:41:59.301232+00:00",
+  "checked_at": "2026-12-07T17:34:33.029924+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -10,11 +10,11 @@
       "endpoint": "https://www.legislation.gov.uk/uksi/2024/data.feed",
       "status": "fetched",
       "review_required": true,
-      "http_status": 200,
-      "sha256": "6e4bf4d78bb8ceb0b3230694d2e216c85846946d04bde3e664a70d27014a12bb",
-      "changed": false,
-      "content_type": "application/atom+xml;charset=utf-8",
-      "bytes_sampled": 152214
+      "http_status": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": true,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 0
     },
     {
       "id": "us-federalregister",
