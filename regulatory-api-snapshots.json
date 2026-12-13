@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T21:04:09.808035+00:00",
+  "checked_at": "2026-12-13T20:23:31.733614+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -26,7 +26,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "604581d3096d9bab5d6f8934677569d017eb9c77b879c835a4a6058124be3f10",
-      "changed": true,
+      "changed": false,
       "content_type": "application/json; charset=utf-8",
       "bytes_sampled": 50988
     },
