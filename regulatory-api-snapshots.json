@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T23:29:05.896465+00:00",
+  "checked_at": "2026-12-16T01:35:12.240449+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -11,10 +11,10 @@
       "status": "fetched",
       "review_required": true,
       "http_status": 200,
-      "sha256": "df474d01f75789816a84d467fbfe2cf1047f03b70a20b025c6f9ab53f1f3f91a",
+      "sha256": "8f5b4218a6d02351c0afa63d9894262f9f639a5e6b88ae6887575e87aef868ca",
       "changed": true,
       "content_type": "application/atom+xml;charset=utf-8",
-      "bytes_sampled": 152302
+      "bytes_sampled": 152295
     },
     {
       "id": "us-federalregister",
@@ -26,7 +26,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "3dd197ece399756f7edb77a6effbe1fc649099bb18e22b481756e7940b6a817f",
-      "changed": true,
+      "changed": false,
       "content_type": "application/json; charset=utf-8",
       "bytes_sampled": 51057
     },
