@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T01:35:12.240449+00:00",
+  "checked_at": "2026-12-16T16:19:25.981888+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -12,7 +12,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "8f5b4218a6d02351c0afa63d9894262f9f639a5e6b88ae6887575e87aef868ca",
-      "changed": true,
+      "changed": false,
       "content_type": "application/atom+xml;charset=utf-8",
       "bytes_sampled": 152295
     },
