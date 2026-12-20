@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T11:00:50.032055+00:00",
+  "checked_at": "2026-12-20T11:10:57.146634+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -21,10 +21,10 @@
       "status": "fetched",
       "review_required": true,
       "http_status": 200,
-      "sha256": "6b054703a98d6505dc1c1e6b1e8a19a8fb53a2d5cbdacedd3f3abb4f4bdd6d9e",
+      "sha256": "3db441a640fd97da8534b9c30937e4d8b43dc4ca459b91f53b91e98db1162ae7",
       "changed": true,
       "content_type": "application/json; charset=utf-8",
-      "bytes_sampled": 51078
+      "bytes_sampled": 51216
     },
     {
       "id": "us-ecfr",
