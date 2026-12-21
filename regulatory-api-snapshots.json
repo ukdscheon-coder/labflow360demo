@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T11:10:57.146634+00:00",
+  "checked_at": "2026-12-21T13:33:51.125908+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -8,9 +8,13 @@
       "authority": "The National Archives",
       "access": "no_key",
       "endpoint": "https://www.legislation.gov.uk/uksi/2024/data.feed",
-      "status": "error",
+      "status": "fetched",
       "review_required": true,
-      "error": "The read operation timed out"
+      "http_status": 200,
+      "sha256": "6c588163b89678063bdab558f8b5cad0aa44ff6302485ca9838a8bb00f4a0b75",
+      "changed": false,
+      "content_type": "application/atom+xml;charset=utf-8",
+      "bytes_sampled": 152331
     },
     {
       "id": "us-federalregister",
@@ -22,7 +26,7 @@
       "review_required": true,
       "http_status": 200,
       "sha256": "3db441a640fd97da8534b9c30937e4d8b43dc4ca459b91f53b91e98db1162ae7",
-      "changed": true,
+      "changed": false,
       "content_type": "application/json; charset=utf-8",
       "bytes_sampled": 51216
     },
@@ -35,8 +39,8 @@
       "status": "fetched",
       "review_required": true,
       "http_status": 200,
-      "sha256": "deb42d4b0b664fb68cfd71803a1a93ec86a8bb4856e060cfa4baaa7d31080263",
-      "changed": false,
+      "sha256": "0d0b3fde4d7a6891cfa94d7cd725e94048ce7c82bb2668b2ef2468a7a439bdbf",
+      "changed": true,
       "content_type": "application/json; charset=utf-8",
       "bytes_sampled": 1000000
     },
