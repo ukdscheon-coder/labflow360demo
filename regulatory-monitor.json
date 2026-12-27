@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:56:12.672899+00:00",
+  "generated_at": "2026-12-27T11:07:16.125162+00:00",
   "sources": [
     {
       "id": "uk-cqc",
@@ -7,7 +7,7 @@
       "authority": "CQC",
       "kind": "regulator",
       "url": "https://www.cqc.org.uk/guidance-regulation/providers/registration/scope-registration/regulated-activities/diagnostic-and-screening-procedures",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": false,
       "review_status": "requires_human_review",
@@ -22,14 +22,14 @@
       "authority": "UKAS",
       "kind": "accreditation",
       "url": "https://www.ukas.com/accreditation/standards/medical-laboratory-accreditation/",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "99e2280e9c4e88e9966e61c54e1e42d447f904f5d93587d0f2ac3a9791832356",
-      "previous_sha256": "ea502e621da9587ac610f5d06ea90225e2147792ea418b16e9f8d67a96cef24c"
+      "sha256": "4fa3d832bf9aed880b5653d25cc6102d5e992dd64aabb2f765d407a439e3f7ab",
+      "previous_sha256": "99e2280e9c4e88e9966e61c54e1e42d447f904f5d93587d0f2ac3a9791832356"
     },
     {
       "id": "us-clia",
@@ -37,7 +37,7 @@
       "authority": "CMS",
       "kind": "regulation",
       "url": "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": false,
       "review_status": "requires_human_review",
@@ -52,14 +52,14 @@
       "authority": "eCFR",
       "kind": "law",
       "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "25b789d488ec02d75d6a5ebd27b245c62ccf17345211c706f197a75abc21a636",
-      "previous_sha256": "0e1d25b4c47e2acc758e8788d203acb23304a8cf34ad80a0151c94b537319899"
+      "sha256": "6d481aa0ffaedac1461bcbc6440698077fb492916bca86d4577dc735de143c13",
+      "previous_sha256": "25b789d488ec02d75d6a5ebd27b245c62ccf17345211c706f197a75abc21a636"
     },
     {
       "id": "au-nata",
@@ -67,14 +67,14 @@
       "authority": "NATA",
       "kind": "accreditation",
       "url": "https://nata.com.au/accreditation/medical-laboratory-accreditation-iso-15189/",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "sha256": "500d04c8d2e344379b2a8b08d89207bc95b1516cf42b63f9f8abdd265a606334",
-      "previous_sha256": "42d44d256d20443548d20c672c606622dc1b2f1ba9885cdb7b0082dd778ac451"
+      "sha256": "74827599405dd767b169c5ea1682cefc918c0c5f5b95d4ca4782076d6d679b4a",
+      "previous_sha256": "500d04c8d2e344379b2a8b08d89207bc95b1516cf42b63f9f8abdd265a606334"
     },
     {
       "id": "kr-law",
@@ -82,7 +82,7 @@
       "authority": "Korean National Law Information Center",
       "kind": "law",
       "url": "https://www.law.go.kr/",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": false,
       "review_status": "requires_human_review",
@@ -97,7 +97,7 @@
       "authority": "e-Gov",
       "kind": "law",
       "url": "https://laws.e-gov.go.jp/",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": false,
       "review_status": "requires_human_review",
@@ -112,14 +112,14 @@
       "authority": "DHA",
       "kind": "regulator",
       "url": "https://www.dha.gov.ae/",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "52522add38d44f619eb310940efe315af18a09399dd1df522f462f863ec29c96",
-      "previous_sha256": "00cc62dcdd403b2517954252679c8d8c974db52a0f674f59eeb1902ab5fb255e"
+      "sha256": "10b1b5f00004779e71fb2893eace7ef96a0bbda990a208b29e0163ab420b4688",
+      "previous_sha256": "52522add38d44f619eb310940efe315af18a09399dd1df522f462f863ec29c96"
     },
     {
       "id": "br-anvisa",
@@ -127,14 +127,14 @@
       "authority": "ANVISA",
       "kind": "regulator",
       "url": "https://www.gov.br/anvisa/pt-br",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "sha256": "f104944760a24487c0283c074fc3d83079fd74955f422eae3a0490cef7db3af2",
-      "previous_sha256": "a2440a0b644cb61ed208df9529fc5e981ae3779bf8e09d3e920352bb0568e58d"
+      "sha256": "33e30e50b2aa411bc7aadaec8f463eeb183c2052b79f4d1db345f65f4924f710",
+      "previous_sha256": "f104944760a24487c0283c074fc3d83079fd74955f422eae3a0490cef7db3af2"
     },
     {
       "id": "iso-15189",
@@ -142,14 +142,14 @@
       "authority": "ISO",
       "kind": "licensed-standard-metadata",
       "url": "https://committee.iso.org/standard/15189",
-      "checked_at": "2026-12-26T10:56:12.672899+00:00",
+      "checked_at": "2026-12-27T11:07:16.125162+00:00",
       "status": "fetched",
       "changed": true,
       "review_status": "requires_human_review",
       "http_status": 200,
       "content_type": "text/html;charset=UTF-8",
-      "sha256": "4f7c5d590dfe6eda59cf8ba28e43649fbe15bf765d239a66e4cf5025ebfb0eec",
-      "previous_sha256": "cfba63fa3278d668828d0cdb0858c7b372279323b7f1e572029cc467d21707c2"
+      "sha256": "666feaf982889333d84d22b8f1616bac3f4b7585f4edd15878812448dcc54cee",
+      "previous_sha256": "4f7c5d590dfe6eda59cf8ba28e43649fbe15bf765d239a66e4cf5025ebfb0eec"
     }
   ]
 }
