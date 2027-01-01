@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:29:30.452798+00:00",
+  "checked_at": "2027-01-01T13:58:17.084559+00:00",
   "note": "Content changes are NOT confirmed legal amendments. No automatic legal activation.",
   "sources": [
     {
@@ -8,13 +8,9 @@
       "authority": "The National Archives",
       "access": "no_key",
       "endpoint": "https://www.legislation.gov.uk/uksi/2024/data.feed",
-      "status": "fetched",
+      "status": "error",
       "review_required": true,
-      "http_status": 200,
-      "sha256": "9a17190b3dc35d815afa6a2c09112c1af1696d964f84b2b875e06d64f7caf647",
-      "changed": false,
-      "content_type": "application/atom+xml;charset=utf-8",
-      "bytes_sampled": 152331
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
       "id": "us-federalregister",
